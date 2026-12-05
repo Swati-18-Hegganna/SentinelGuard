@@ -1,0 +1,11 @@
+[
+  "amount",
+  "hour",
+  "device_risk_score",
+  "ip_risk_score",
+  "transaction_velocity",
+  "account_age_days",
+  "is_international",
+  "merchant_category",
+  "country"
+]

@@ -1,0 +1,1 @@
+Run `python -m app.train` to create the trained model and feature list in this folder. Model binaries are excluded from Git by .gitignore; anyone cloning the repository can reproduce them from the included generator and training code.
