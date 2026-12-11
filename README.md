@@ -151,3 +151,6 @@ The dashboard attempts to display SHAP global feature importance when the packag
 - Add threshold tuning based on business costs.
 - Add SHAP explanations with a compatible environment.
 - Add authentication, audit logging, encrypted storage and monitoring before any real deployment.
+
+## Live Demo
+https://sentinelguard-wj2hh3suyazq9j7b8yatxk.streamlit.app/
