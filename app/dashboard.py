@@ -9,7 +9,10 @@ import requests
 import pandas as pd
 import streamlit as st
 import matplotlib.pyplot as plt
-from app.model_utils import ROOT, load_artifacts, FEATURES, NUMERIC, CATEGORICAL
+from app.model_utils import (
+    ROOT, load_artifacts, FEATURES, NUMERIC, CATEGORICAL,
+    prepare_one, risk_reasons, get_threshold
+)
 
 API_URL = "http://127.0.0.1:8000"
 st.set_page_config(page_title="SentinelGuard", page_icon="🛡️", layout="wide")
